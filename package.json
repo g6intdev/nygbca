@@ -9,11 +9,11 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@prisma/client": "^6.8.2",
+    "@prisma/client": "6.12.0",
     "autoprefixer": "^10.4.21",
-    "next": "15.3.3",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0"
+    "next": "15.5.31",
+    "react": "19.0.9",
+    "react-dom": "19.0.9"
   },
   "devDependencies": {
     "@tailwindcss/typography": "^0.5.16",
@@ -22,13 +22,21 @@
     "@types/react": "19.0.10",
     "daisyui": "^4.12.23",
     "eslint": "^9.28.0",
-    "eslint-config-next": "^15.5.0",
+    "eslint-config-next": "15.5.31",
     "eslint-plugin-next": "^0.0.0",
     "html5-qrcode": "^2.3.8",
-    "postcss": "^8.5.6",
-    "prisma": "^6.4.1",
+    "postcss": "8.5.35",
+    "prisma": "6.12.0",
     "tailwindcss": "^3.4.17",
     "typescript": "^5.7.3"
   },
-  "packageManager": "npm@10.8.2+sha512.c7f0088c520a46596b85c6f8f1da943400199748a0f7ea8cb8df75469668dc26f6fb3ba26df87e2884a5ebe91557292d0f3db7d0929cdb4f14910c3032ac81fb"
+  "packageManager": "npm@10.8.2+sha512.c7f0088c520a46596b85c6f8f1da943400199748a0f7ea8cb8df75469668dc26f6fb3ba26df87e2884a5ebe91557292d0f3db7d0929cdb4f14910c3032ac81fb",
+  "overrides": {
+    "next": {
+      "postcss": "8.5.35"
+    },
+    "@tailwindcss/typography": {
+      "postcss-selector-parser": "6.1.6"
+    }
+  }
 }
